@@ -323,4 +323,3 @@ rpa config export
 1. Use keyboard shortcuts
 2. Search terminal history
 3. Clear output regularly
-```
